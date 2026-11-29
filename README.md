@@ -117,3 +117,7 @@ python tools/verify_zhtw_vocab.py --verify-idempotent --check README.md AGENTS.m
 ## 授權
 
 [MIT](LICENSE)
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
